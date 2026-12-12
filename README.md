@@ -6,3 +6,7 @@ Documento creado por Mateo Ballester Pérez (manager).
 - Creación repositorio remoto público con GH CLI.
 - Creación de rama develop por Manager.
 - Creación de issues e hitos por Manager.
+- Creación del proyecto Maven por Programador.
+- Creación interfaz Figura.java por Progamador.
+- Creación clase Cuadrado.java por Programador.
+- Creación prueba CuadradoTest.java por Tester.
